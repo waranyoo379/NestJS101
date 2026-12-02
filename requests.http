@@ -1,0 +1,53 @@
+### ===== 6.1 Shipping =====
+GET http://localhost:3000/shipping?weight=1&zone=bangkok
+
+###
+GET http://localhost:3000/shipping?weight=2.5&zone=north
+
+###
+GET http://localhost:3000/shipping?weight=0.5&zone=south
+
+###
+GET http://localhost:3000/shipping?weight=-1&zone=north
+
+###
+GET http://localhost:3000/shipping?zone=north
+
+###
+GET http://localhost:3000/shipping?weight=2&zone=mars
+
+### ===== 6.2 Fine =====
+GET http://localhost:3000/fine?days=2&type=general
+
+###
+GET http://localhost:3000/fine?days=8&type=general
+
+###
+GET http://localhost:3000/fine?days=10&type=reserve
+
+###
+GET http://localhost:3000/fine?days=60&type=reference
+
+###
+GET http://localhost:3000/fine?days=-3&type=general
+
+###
+GET http://localhost:3000/fine?days=5&type=magazine
+
+### ===== 6.3 Electricity =====
+GET http://localhost:3000/electricity?units=100&type=residential
+
+###
+GET http://localhost:3000/electricity?units=200&type=residential
+
+###
+GET http://localhost:3000/electricity?units=500&type=business
+
+###
+GET http://localhost:3000/electricity?units=0&type=residential
+
+###
+GET http://localhost:3000/electricity?units=abc&type=residential
+
+###
+GET http://localhost:3000/electricity?units=100&type=factory
